@@ -193,6 +193,7 @@
     cur = t; step = 0;
     var h = '<a class="back" href="#">← All topics</a>';
     h += '<header class="thead ' + t.sev + '"><span class="tag">' + t.tag + '</span><h1 id="tTitle" tabindex="-1">' + t.title + '</h1></header>';
+    if (t.alert) h += '<p class="doubt">' + t.alert + '</p>';
     if (t.when) h += '<p class="when' + (t.sev !== 'calm' ? ' crit-when' : '') + '">' + t.when + '</p>';
     // The step cards come straight after the "when" line; reference panels such
     // as the CPR depth-by-age cards follow the steps instead of pushing them down.

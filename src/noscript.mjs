@@ -49,6 +49,7 @@ for (const [cat, ids] of CATS) {
     const t = byId[id];
     html += '<section class="nojs-topic" id="' + t.id + '">';
     html += '<p class="tag">' + esc(t.tag) + '</p><h3>' + esc(t.title) + '</h3>';
+    if (t.alert) html += '<p class="doubt">' + t.alert + '</p>';
     if (t.when) html += '<div class="when">' + t.when + '</div>';
     let n = 0, lastG = null, open = false;
     const openList = () => { if (!open) { html += '<ol>'; open = true; } };
