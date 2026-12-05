@@ -50,17 +50,17 @@ How content is sourced, checked and approved: [docs/CLINICAL_GOVERNANCE.md](docs
 ## Known issues
 
 - **No clinical review yet.** Every topic and picture is waiting for a qualified reviewer.
-- **High findings open:**
-  - anaphylaxis: the app names only EpiPen and Anapen, but four adrenaline devices are now approved in Australia, including a nasal spray (F01);
-  - anaphylaxis: it doesn't say "if in doubt, give adrenaline" (F02);
-  - button batteries: it misses the "nothing by mouth if there is bleeding" condition (F07);
-  - pictures: the AI-generated pictures are unreviewed (F44).
-- **Pictures that may show the wrong technique:**
-  - infant back blows: the head is not clearly lower than the body;
-  - adrenaline injector: held flat along the thigh in one picture;
-  - nosebleed: pinching the bony bridge, not the soft part;
-  - airway: no clear head tilt and chin lift;
-  - recovery position: the knee is not clearly bent.
+- **High findings still open.** The wording below is in the app for a reviewer to accept or change. It is not signed off.
+  - anaphylaxis: the topic lists EpiPen, Anapen, Jext and neffy, and says to use the prescribed device or any available adrenaline device (F01). Anapen dose availability still has to be confirmed.
+  - anaphylaxis: "IF IN DOUBT, GIVE ADRENALINE DEVICE. Then call 000." sits at the top of the topic (F02).
+  - button batteries: nothing by mouth if difficulty breathing or bleeding; otherwise honey, or jam under 12 months (never honey) or if there is no honey (F07). Source: ANZCOR 9.5.1, amended July 2026.
+  - pictures: the AI-generated pictures that remain on screen are unreviewed (F44).
+- **Pictures taken off the screen until a reviewer checks them** (the files are still in the repo; the step falls back to the line drawing):
+  - infant back blows, including the choking flip card;
+  - the adrenaline injector held flat along the thigh (one step picture). The home anaphylaxis card shows the injector pressed straight in, so that card stays;
+  - nosebleed pinching the bony bridge. The bleeding flip card does not show a nosebleed, so that card stays;
+  - the airway photo with a hand on the nose and no chin lift. The collapsed-person card's airway panel shows a hand on the forehead and under the chin, so that card stays;
+  - recovery position with the top knee not bent forward: the unconscious flip card and the seizure flip card. The separate step photo that does show the knee bent stays.
 - **Inconsistent picture styles:** photo-style pictures, illustrated cards and older line drawings are mixed. Some pictures have words printed in them, which can't be corrected without regenerating the picture.
 
 ## Feedback wanted

@@ -65,11 +65,12 @@ var TOPICS = [
 {
   id:'anaphylaxis',
   body:{hi:['thigh'], title:'Where the autoinjector goes', caption:'The muscle on the outer side of each thigh is highlighted. That\u2019s where the adrenaline autoinjector goes.'}, sev:'crit', tag:'Life-threatening', title:'Anaphylaxis', short:'Severe allergic reaction', icon:'autoinjector',
-  k:'anaphylaxis allergy allergic epipen anapen adrenaline swelling hives peanut bee',
+  k:'anaphylaxis allergy allergic epipen anapen jext neffy adrenaline device nasal spray swelling hives peanut bee',
+  alert:'<strong>IF IN DOUBT, GIVE ADRENALINE DEVICE.</strong> Then call 000.',
   when:'<strong>Signs:</strong> difficult or noisy breathing, wheeze or persistent cough, swelling of the face, tongue or throat, hoarse voice or trouble talking, dizziness or collapse, a young child going pale and floppy. Vomiting, stomach pain, hives or welts can also be signs.',
   steps:[
     {a:'layflat', t:'<b>Lay them flat. Don’t let them stand or walk.</b> If breathing is hard, let them sit. Remove the trigger if you can.'},
-    {a:'autoinjector', t:'<b>Give their adrenaline autoinjector</b> (EpiPen or Anapen) into the outer thigh. Follow their ASCIA Action Plan if they have one.'},
+    {a:'autoinjector', t:'Adrenaline devices in Australia: EpiPen®, Anapen®, Jext® (injectors) and neffy® (nasal spray). Use the device prescribed to the person. If that device isn’t available, use any available adrenaline device.'},
     {a:'phone', t:'<b>Call 000.</b>'},
     {a:'puffer', t:'If they have asthma, give their reliever puffer for breathing symptoms, <b>after</b> the adrenaline.'},
     {a:['timer','5 min'], t:'No improvement after <b>5 minutes</b>: give a second autoinjector if one is available.'},
@@ -230,9 +231,8 @@ var TOPICS = [
     {g:'Poisons', a:'eye', t:'<b>In the eye:</b> hold the eyelids open and flush with cold water for 15 minutes.'},
     {g:'Poisons', a:'air', t:'<b>Breathed in:</b> get them into fresh air without breathing it yourself.'},
     {g:'Poisons', a:'bottle', t:'Find out what, how much and when. <b>Take the container</b> to hospital with them.'},
-    {g:'Button battery', a:'hospital', t:'Suspect it if a device’s battery cover is open, or a child is drooling, vomiting or has chest pain. <b>Go to an emergency department or call 000 immediately.</b>'},
-    {g:'Button battery', a:['honey','Honey: 10 mL every 10 min'], t:'On the way, if they can breathe and swallow without trouble: <b>over 1 year</b>, 2 teaspoons (10 mL) of honey every 10 minutes. Use jam if there’s no honey.'},
-    {g:'Button battery', a:['honey','Jam: 10 mL every 10 min'], t:'<b>Under 1 year:</b> 2 teaspoons of jam every 10 minutes. <b>Never honey</b> for a baby. Nothing else by mouth, and don’t delay getting help to do this.'}
+    {g:'Button battery', a:'hospital', t:'Suspect it if a device’s battery cover is open, or a child is drooling, vomiting or has chest pain. <b>Seek medical care immediately.</b> Call 000 if difficulty breathing or bleeding, otherwise call Poisons 13 11 26.'},
+    {g:'Button battery', a:['honey','10 mL every 10 min'], t:'<b>Give nothing by mouth</b> if there is difficulty breathing or bleeding. Otherwise, 10 mL (2 teaspoons) of honey every 10 minutes on the way to care — jam if under 12 months (never honey under 12 months), or if no honey. Give nothing else by mouth. Do not delay care to give honey or jam.'}
   ],
   dont:['Don’t make them vomit.','Don’t give anything to “neutralise” a chemical.'],
   src:'ANZCOR <a href="'+AZ+'first-aid/guideline-9-5-1-first-aid-management-of-poisoning">Guideline 9.5.1, Poisoning</a> (approved June 2025, amended July 2026).'

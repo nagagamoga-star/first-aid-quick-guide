@@ -295,6 +295,8 @@ html:not(.js) .carousel,html:not(.js) .index{display:none}
 .tag{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
 .crit .tag,.thead.crit .tag{color:var(--alarm)}
 .urgent .tag,.thead.urgent .tag{color:var(--warn)}
+.doubt{margin:0;padding:14px 16px;border-radius:16px;background:var(--alarm);color:#fff;font-family:var(--font-display);font-weight:800;font-size:clamp(20px,5vw,28px);line-height:1.25;letter-spacing:-.02em}
+.doubt strong{font-weight:800}
 .when{background:var(--calm-bg);border-radius:14px;padding:12px 14px}
 .crit-when{background:color-mix(in srgb,var(--alarm) 12%,var(--card))}
 .when strong{color:var(--alarm)}

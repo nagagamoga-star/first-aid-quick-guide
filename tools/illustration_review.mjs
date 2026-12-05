@@ -81,12 +81,14 @@ for (const t of TOPICS){
 let cardsHtml = '';
 try {
   const cards = JSON.parse(fs.readFileSync(root + 'data/topic-cards.json', 'utf8')).cards || [];
-  cardsHtml = '<h2>Topic cards, not reviewed</h2><p>These ' + cards.length + ' pictures are the home-screen flip deck. They are AI-generated. The words in the alt text are taken from the written steps in src/topics.js. Text drawn on the picture is not the instruction. None of these cards is clinically approved.</p>';
+  const held = cards.filter(c => c.shown === false).length;
+  cardsHtml = '<h2>Topic cards, not reviewed</h2><p>These ' + cards.length + ' pictures are the home-screen flip deck' + (held ? ' (' + held + ' withheld from the app; the file is kept)' : '') + '. They are AI-generated. The words in the alt text are taken from the written steps in src/topics.js. Text drawn on the picture is not the instruction. None of these cards is clinically approved. Pictures not yet clinically reviewed. Follow the written steps.</p>';
   for (const c of cards) {
     const notes = (c.reviewNotes || []).map(x => '<li>' + x + '</li>').join('');
-    cardsHtml += '<article class="pair"><div class="step"><p class="meta">' + c.id + (c.topic ? ' · #' + c.topic : ' · cover') + '</p><p>' + c.alt + '</p>' +
+    const off = c.shown === false;
+    cardsHtml += '<article class="pair"><div class="step"><p class="meta">' + c.id + (c.topic ? ' · #' + c.topic : ' · cover') + (off ? ' · withheld from the app' : '') + '</p><p>' + c.alt + '</p>' +
       (notes ? '<ul>' + notes + '</ul>' : '') + '</div>' +
-      '<figure><figcaption>This pull request</figcaption><img class="cardpic" src="../../' + c.file + '" alt=""></figure>' +
+      '<figure><figcaption>' + (off ? 'Withheld from the app' : 'This pull request') + '</figcaption><img class="cardpic" src="../../' + c.file + '" alt=""></figure>' +
       '<figure><figcaption>Not approved</figcaption><p>Picture not yet clinically reviewed.</p></figure></article>';
   }
 } catch (e) { cardsHtml = ''; }
